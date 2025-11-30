@@ -1,1 +1,1 @@
-Welcome to the SRP5361 wiki!
+[Вы вероятно ищете часто задаваемые вопросы](https://github.com/seeedl1ng/SRP5361/wiki/FAQ)
