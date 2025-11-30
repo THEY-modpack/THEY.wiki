@@ -1,1 +1,1 @@
-[Вы вероятно ищете часто задаваемые вопросы](https://github.com/seeedl1ng/SRP5361/wiki/FAQ)
+# [Вы вероятно ищете часто задаваемые вопросы](https://github.com/seeedl1ng/SRP5361/wiki/FAQ)
