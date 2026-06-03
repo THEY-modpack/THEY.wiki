@@ -22,7 +22,7 @@
 "C:\Program Files\Eclipse Adoptium\jre-26.0.0.35-hotspot\bin\java" -Xmx5G -Xms5G -jar cleanroom-0.5.8-alpha.jar nogui 
 pause
 ```
-Первые ковычки - путь до java.exe
+Первые кавычки - путь до java.exe
 
 -Xmx - максимальное значение ОЗУ
 
