@@ -16,6 +16,7 @@ Is the game lagging? Or do you have a weak CPU? - offload the server part of the
 3) Run Cleanroom...installer.jar > Install server > Select server folder > OK
 4) Download Radmin VPN https://www.radmin-vpn.com > Create a network > Invite your friends
 5) Create a start.bat file and enter the launch parameters:
+
 **Example:**
 ```
 "C:\Program Files\Eclipse Adoptium\jre-26.0.0.35-hotspot\bin\java" -Xmx5G -Xms5G -jar cleanroom-0.5.8-alpha.jar nogui 
