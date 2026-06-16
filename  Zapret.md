@@ -25,3 +25,6 @@ cdn-raw.modrinth.com
 docs.modrinth.com
 support.modrinth.com
 ```
+Иначе...
+
+<img width="584" height="391" alt="image_2026-06-16_21-26-42" src="https://github.com/user-attachments/assets/78861803-bd20-4b96-89ef-ad990bd3da2a" />
