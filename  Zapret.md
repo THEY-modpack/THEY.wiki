@@ -1,4 +1,6 @@
-https://github.com/Flowseal/zapret-discord-youtube/releases
+Скачать: https://github.com/Flowseal/zapret-discord-youtube/releases
+
+Домены:
 
  + в 80% случая (если вы без VPN) нужно добавить некоторые домены в шифрование через zapret \lists\list-general.txt
 ```
