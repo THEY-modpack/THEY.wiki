@@ -9,6 +9,7 @@ api.curseforge.com
 api.modrinth.com
 cdn-raw.modrinth.com
 cdn.modrinth.com
+curse.cleanroommc.com
 docs.modrinth.com
 edge.forgecdn.net
 jitpack.io
