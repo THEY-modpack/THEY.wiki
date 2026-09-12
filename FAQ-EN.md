@@ -8,10 +8,24 @@ Most of the rendering (GPU) is taken away:
 Just disable them or remove them from the modpack
 
 # Server Installation
-Is the game lagging? Or do you have a weak CPU? - offload the server part of the modpack to the server
+Is the game lagging? Or do you have a weak CPU? - offload the server part of the modpack to the server!
+
+<details>
+ <summary>
+
+### Free hosting [Play.Hosting](https://play.hosting) or any other
+
+ </summary>
+</details>
+
+<details>
+ <summary>
 
 ### If you have a 2nd computer
-1) Download the modpack with the "serv" suffix from [releases](https://github.com/seeedl1ng/THEY/releases)
+
+ </summary>
+
+1) Download the modpack with the "serv" suffix from [releases](https://github.com/THEY-modpack/THEY/releases)
 2) Download [Cleanroom](https://github.com/CleanroomMC/Cleanroom/releases) (which is installer.jar)
 3) Run Cleanroom...installer.jar > Install server > Select server folder > OK
 4) Download Radmin VPN https://www.radmin-vpn.com > Create a network > Invite your friends
@@ -38,3 +52,4 @@ pause - stops ticks if there are no players on the server
 
 6) Run start.bat (to turn off the server, write stop in the console)
 
+</details>
