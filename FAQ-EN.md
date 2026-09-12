@@ -13,7 +13,7 @@ Is the game lagging? Or do you have a weak CPU? - offload the server part of the
 <details>
  <summary>
 
-### Free hosting [Play.Hosting](https://play.hosting) or any other
+### Free hosting (https://play.hosting), or any other
 
  </summary>
 </details>
@@ -21,35 +21,72 @@ Is the game lagging? Or do you have a weak CPU? - offload the server part of the
 <details>
  <summary>
 
-### If you have a 2nd computer
+### If you have a second PC
 
- </summary>
+</summary>
 
-1) Download the modpack with the "serv" suffix from [releases](https://github.com/THEY-modpack/THEY/releases)
-2) Download [Cleanroom](https://github.com/CleanroomMC/Cleanroom/releases) (which is installer.jar)
-3) Run Cleanroom...installer.jar > Install server > Select server folder > OK
-4) Download Radmin VPN https://www.radmin-vpn.com > Create a network > Invite your friends
-5) Create a start.bat file and enter the launch parameters:
-
-**Example:**
+1. Download the build with the **"serv"** suffix from the [Releases](https://github.com/THEY-modpack/THEY/releases), or Beta version using PowerShell:
 ```
-"C:\Program Files\Eclipse Adoptium\jre-26.0.0.35-hotspot\bin\java" -Xmx5G -Xms5G -jar cleanroom-0.5.8-alpha.jar nogui 
-pause
+
 ```
-The first quotes are the path to java.exe
+  1.1. *For the **Release** version, extract the archive and run the ?INSTALLER?*
 
--Xmx - maximum RAM value
+2. Download [Cleanroom](https://github.com/CleanroomMC/Cleanroom/releases) (which `installer.jar`)
+3. Run **Cleanroom Installer** → **Install Server** → select your server folder → **OK**
+4. Download **Radmin VPN**: https://www.radmin-vpn.com → Create Network → Invite your friends
+5. Replace four values in `start.ps1`:
 
--Xms - how much RAM do you allocate
+ * `$Java = "..."` — path to your `java.exe`
 
-> /\ Set both of these values to be the same
+* `-Xmx` — maximum heap size
 
-"cleanroom_name".jar - server file name.jar
+* `-Xms` — initial heap size
 
-nogui - disables the console GUI (if the core supports a GUI)
+> ⚠️ Keep `-Xms` and `-Xmx` set to the same value
 
-pause - stops ticks if there are no players on the server
+* `cleanroom-[version]-alpha.jar` — the name of the Cleanroom server JAR
 
-6) Run start.bat (to turn off the server, write stop in the console)
+---
+
+<details>
+ <summary>More information about the JVM arguments</summary>
+  <sub>
+
+ 
+
+* `-XX:+UseZGC` — Enables the Z Garbage Collector. Recommended for servers with 4 GB or more of allocated memory
+
+ 
+
+* `-XX:+UseCompactObjectHeaders` — Reduces object header size (In a future release it is expected to be enabled by default)
+
+ 
+
+* `-XX:+PerfDisableSharedMem` — Disables the legacy JVM `hsperfdata` interface, used by older diagnostic tools (VisualVM/jstat). Use JFR or Flare instead
+
+ 
+
+* `--enable-native-access=ALL-UNNAMED` `--add-opens=java.base/java.lang=ALL-UNNAMED` `--add-opens=java.base/sun.nio.ch=ALL-UNNAMED` - Required for compatibility with Java 25–26.
+
+ 
+
+* `-Dlog4j.configurationFile=config/log4j2.xml` — Uses a custom Log4j2 configuration (colored and formatted console output, from config/log4j2.xml)
+
+ 
+
+* `nogui` — Disables the graphical server console (if the server supports a GUI)
+
+ 
+
+* `Pause` — "Press Enter to continue..." after the server stops
+
+   </sub>
+</details>
+
+---
+
+6. Run `start.ps1`
+
+> To stop the server, type `stop` in the server console
 
 </details>
