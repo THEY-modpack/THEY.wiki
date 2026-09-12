@@ -13,7 +13,7 @@
 <details>
  <summary>
 
-### Бесплатный хостинг [Play.Hosting](https://play.hosting/) или любой другой
+### Бесплатный хостинг (https://play.hosting), или любой другой
 
  </summary>
 </details>
@@ -25,31 +25,67 @@
 
  </summary>
 
-1) Скачать сборку с суффиксом "serv" из [релизов](https://github.com/THEY-modpack/THEY/releases)
-2) Скачать [Cleanroom](https://github.com/CleanroomMC/Cleanroom/releases) (который installer.jar)
-3) Запустить Cleanroom...installer.jar > Install server > Выбрать папку с сервером > OK (**! Для установки нужен [zapret](https://github.com/Flowseal/zapret-discord-youtube/releases) или VPN**)
-4) Скачать Radmin VPN https://www.radmin-vpn.com/ru > Создайте сеть > Пригласите друзей
-5) Создать start.bat и прописать в нём параметры запуска:
-
-**Пример:**
+1. Скачать сборку с суффиксом **"serv"** из [Релизов](https://github.com/THEY-modpack/THEY/releases) или Бета версию через Powershell:
 ```
-"C:\Program Files\Eclipse Adoptium\jre-26.0.2.10-hotspot\bin\java" -Xmx5G -Xms5G -jar cleanroom-0.5.8-alpha.jar nogui 
-pause
+
 ```
-Первые кавычки - путь до java.exe
+  1.1. *Для **Релиз** версии распаковать сборку и запустить ?ИНСТАЛЛЕР?*
 
--Xmx - максимальное значение ОЗУ
+2. Скачать [Cleanroom](https://github.com/CleanroomMC/Cleanroom/releases) (который `installer.jar`)
+3. Запустить **Cleanroom Installer** → **Install Server** → выбрать папку сервера → **OK** (**! Для установки нужен zapret + [домены](https://github.com/seeedl1ng/THEY/wiki/%C2%A0Zapret) или VPN**)
+4. Скачать **Radmin VPN**: https://www.radmin-vpn.com/ru > Создайте сеть > Пригласите друзей
+5. Заменить 4 параметра в `start.ps1`:
 
--Xms - сколько ты выделяешь ОЗУ
+* `$Java = "..."` - путь до вашей `java.exe`
 
-> /\ Оба этих значения ставьте одинаковыми
+* `-Xmx` - максимальное значение ОЗУ
 
-"название_ядра".jar - имя файла сервера.jar
+* `-Xms` - начальный размер ОЗУ
 
-nogui - отключает графический интерфейс консоли (если ядро поддерживает GUI)
+> ⚠️ Оставьте `-Xms` и `-Xmx` одинаковыми
 
-pause - останавливает тики, если на сервере нет игроков
+* `cleanroom-[версия]-alpha.jar` - имя ядра Cleanroom.jar
 
-6) Запустить start.bat (чтобы выключить сервер пропиши stop в консоли)
+---
+
+<details>
+ <summary>Подробнее о других аргументах:</summary>
+  <sub>
+
+ 
+
+* `-XX:+UseZGC` - сборщик мусора ZGC, эффективен при выделенных 4+ ГБ ОЗУ
+
+ 
+
+* `-XX:+UseCompactObjectHeaders` - Уменьшает размер заголовков объектов в памяти (В будущих версиях ожидается, что она будет включена по умолчанию)
+
+ 
+
+* `-XX:+PerfDisableSharedMem` - Отключает старый `hsperfdata` интерфейс JVM, используемый старыми диагностическими инструментами (VisualVM/jstat). Лучше используйте Flare
+
+ 
+
+* `--enable-native-access=ALL-UNNAMED` `--add-opens=java.base/java.lang=ALL-UNNAMED` `--add-opens=java.base/sun.nio.ch=ALL-UNNAMED` - Требуется для совместимости с Java 25-26
+
+ 
+
+* `-Dlog4j.configurationFile=config/log4j2.xml` - использует пользовательскую конфигурацию Log4j2 (цветной вывод и форматирование логов, из config/log4j2.xml)
+
+ 
+
+* `nogui` - отключает графический интерфейс консоли (если ядро поддерживает GUI)
+
+ 
+
+* `Pause` - После остановки сервера "Press Enter to continue..."
+
+  </sub>
+</details>
+
+---
+
+6. Запустить `start.ps1`
+> Чтобы выключить сервер, введите `stop` в консоли
 
 </details>
