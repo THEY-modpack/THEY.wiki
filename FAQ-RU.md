@@ -8,10 +8,24 @@
 Просто выключите или удалите их из сборки
 
 # Установка на сервер
-Лагает игра? или у вас слабый проц? - разгрузите серверную часть сборки на сервер
+Лагает игра? или у вас слабый проц? - разгрузите серверную часть сборки на сервер!
 
-### Если у вас есть 2-й комп
-1) Скачать сборку с суффиксом "serv" из [релизов](https://github.com/seeedl1ng/THEY/releases)
+<details>
+ <summary>
+
+### Бесплатный хостинг [Play.Hosting](https://play.hosting/) или любой другой
+
+ </summary>
+</details>
+
+<details>
+ <summary>
+
+  ### Если у вас есть 2-й комп
+
+ </summary>
+
+1) Скачать сборку с суффиксом "serv" из [релизов](https://github.com/THEY-modpack/THEY/releases)
 2) Скачать [Cleanroom](https://github.com/CleanroomMC/Cleanroom/releases) (который installer.jar)
 3) Запустить Cleanroom...installer.jar > Install server > Выбрать папку с сервером > OK (**! Для установки нужен [zapret](https://github.com/Flowseal/zapret-discord-youtube/releases) или VPN**)
 4) Скачать Radmin VPN https://www.radmin-vpn.com/ru > Создайте сеть > Пригласите друзей
@@ -19,7 +33,7 @@
 
 **Пример:**
 ```
-"C:\Program Files\Eclipse Adoptium\jre-26.0.0.35-hotspot\bin\java" -Xmx5G -Xms5G -jar cleanroom-0.5.8-alpha.jar nogui 
+"C:\Program Files\Eclipse Adoptium\jre-26.0.2.10-hotspot\bin\java" -Xmx5G -Xms5G -jar cleanroom-0.5.8-alpha.jar nogui 
 pause
 ```
 Первые кавычки - путь до java.exe
@@ -37,3 +51,5 @@ nogui - отключает графический интерфейс консо�
 pause - останавливает тики, если на сервере нет игроков
 
 6) Запустить start.bat (чтобы выключить сервер пропиши stop в консоли)
+
+</details>
