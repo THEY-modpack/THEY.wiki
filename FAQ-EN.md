@@ -1,4 +1,4 @@
-# It's lagging, I have a weak PC/laptop
+# - It's lagging, I have a weak PC/laptop
 Most of the rendering (GPU) is taken away:
 
 1. Mo' Bends
